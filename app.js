@@ -5,7 +5,7 @@ const scopes='user-read-playback-state user-modify-playback-state user-read-curr
 let token=null, page='setup', device='', generation=0, refreshJob=null, lastSearch='', searchType='track';
 const read=k=>{try{return JSON.parse(sessionStorage.getItem(k))}catch{return null}};
 const save=(k,v)=>sessionStorage.setItem(k,JSON.stringify(v));
-const client=()=>localStorage.getItem('music_client')||'';
+const client=()=>localStorage.getItem('music_client')||'270bad99b1fb417e9156fe6538504660';
 function note(s=''){status.textContent=s}
 function el(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n}
 function button(text,fn,cls){const b=el('button',text,cls);b.onclick=()=>Promise.resolve().then(fn).catch(error);return b}
